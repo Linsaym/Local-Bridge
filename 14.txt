@@ -1,8 +1,0 @@
-p1
-vless://b2f09fe5-0afb-4881-96d8-eda70a4b65f5@2.27.122.64:29210?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Nhb35vtHr7eMpZAsX6iemBQfGmdgCMAmoOr8FkSe6kA&security=reality&sid=781590&sni=www.amd.com&spx=%2FMcc9Td2C9EN44Ld&type=tcp#HeLL-Papa_1
-
-p2
-vless://603a2e7c-274d-42a5-bc20-67534e93ee87@2.27.122.64:29210?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Nhb35vtHr7eMpZAsX6iemBQfGmdgCMAmoOr8FkSe6kA&security=reality&sid=f90ad557922b5662&sni=www.amd.com&spx=%2Fq1GPv5IUnq78DIl&type=tcp#HeLL-Papa_2
-
-ln
-vless://21b8806b-4172-40bf-ac3e-7a321f5028e3@2.27.122.64:29210?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Nhb35vtHr7eMpZAsX6iemBQfGmdgCMAmoOr8FkSe6kA&security=reality&sid=781590&sni=www.amd.com&spx=%2F59I76BDXvvdzW3j&type=tcp#HeLL-LevNout
